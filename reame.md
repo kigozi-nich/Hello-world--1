@@ -4,7 +4,7 @@ This software was created as my first personal software portfolio project. The p
 
 The project also demonstrates how to create, run, and manage a software project using Visual Studio Code and GitHub.
 
-[Software Demo Video](https://youtube.com/your-video-link)
+[Software Demo Video](https://youtu.be/BT_X7MJmwOg)
 
 # Development Environment
 
